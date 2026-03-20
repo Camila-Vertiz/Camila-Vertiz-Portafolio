@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 100 100">
+  <!-- Soft, dark "verde agua" rounded background -->
+  <rect width="100" height="100" rx="24" fill="#0a1f1e" stroke="#3aa8a8" stroke-width="4"/>
+  
+  <!-- "CV" Initials using the bright pastel green accent -->
+  <text 
+    x="50" y="56" 
+    font-family="system-ui, -apple-system, sans-serif" 
+    font-weight="800" 
+    font-size="42" 
+    fill="#52c4c4" 
+    text-anchor="middle" 
+    dominant-baseline="middle" 
+    letter-spacing="-1">
+    CV
+  </text>
+  
+  <!-- Subtle decorative dot -->
+  <circle cx="78" cy="74" r="5" fill="#a8fff1"/>
+</svg>
